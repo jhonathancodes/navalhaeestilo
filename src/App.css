@@ -1,0 +1,30 @@
+/* App.css */
+.app-container {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  background-color: #f4f4f4; 
+  position: relative;
+}
+
+.main-content {
+  flex: 1;
+  min-height: auto;
+  background-color: #f4f4f4;
+  position: relative;
+  z-index: 1;
+}
+
+@supports (-webkit-appearance: none) {
+  .app-container {
+    min-height: 100vh;
+    min-height: -webkit-fill-available;
+  }
+}
+
+@media screen and (max-width: 768px) {
+  .app-container {
+    min-height: 100vh;
+    min-height: -webkit-fill-available;
+  }
+}

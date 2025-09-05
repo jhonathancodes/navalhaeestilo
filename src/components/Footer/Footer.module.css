@@ -1,0 +1,174 @@
+/* src/components/Footer/Footer.module.css */
+.footer {
+  background-color: black;
+  color: white;
+  padding: 30px 15px 20px;
+  margin-top: auto; 
+  min-height: var(--footer-height, 80px);
+}
+
+.footerContent {
+  max-width: 1200px;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column; /* Sempre em coluna */
+  gap: 25px;
+  align-items: center; /* Centraliza tudo */
+  text-align: center; /* Centraliza o texto */
+}
+
+/* Seção Principal */
+.mainSection {
+  text-align: center;
+}
+
+.businessName {
+  margin: 0 0 8px 0;
+  font-size: 20px;
+  font-weight: bold;
+  color: #fff;
+}
+
+.address {
+  margin: 0;
+  font-size: 14px;
+  color: #ccc;
+  line-height: 1.4;
+}
+
+/* Seção Redes Sociais */
+.socialSection {
+  text-align: center;
+}
+
+.sectionTitle {
+  margin: 0 0 15px 0;
+  font-size: 16px;
+  font-weight: 600;
+  color: #fff;
+}
+
+.socialLinks {
+  display: flex;
+  flex-direction: column; /* Ícones um embaixo do outro */
+  gap: 12px;
+  align-items: center;
+}
+
+.socialLink {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  color: #ccc;
+  text-decoration: none;
+  font-size: 14px;
+  transition: color 0.3s ease, transform 0.3s ease;
+}
+
+.socialLink:hover {
+  color: #fff;
+  transform: translateY(-2px);
+}
+
+.socialIcon {
+  font-size: 18px;
+}
+
+.socialLink:hover .socialIcon {
+  color: #25d366; /* Verde WhatsApp */
+}
+
+.socialLink:first-child:hover .socialIcon {
+  color: #e1306c; /* Rosa Instagram */
+}
+
+/* Seção Copyright e Desenvolvedor */
+.bottomSection {
+  display: flex;
+  flex-direction: column; /* Sempre em coluna */
+  align-items: center;
+  gap: 15px;
+  padding-top: 20px;
+  border-top: 1px solid #555;
+  text-align: center;
+}
+
+.copyright {
+  margin: 0;
+  font-size: 12px;
+  color: #aaa;
+}
+
+.developer {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+.developedBy {
+  font-size: 11px;
+  color: #999;
+}
+
+.developerLink {
+  display: inline-flex;
+  align-items: center;
+  text-decoration: none;
+  transition: opacity 0.3s ease;
+}
+
+.developerLink:hover {
+  opacity: 0.8;
+}
+
+.logo {
+  height: 22px;
+  width: auto;
+  border-radius: 4px;
+  transition: transform 0.3s ease;
+}
+
+.logo:hover {
+  transform: scale(1.05);
+}
+
+/* Responsividade para dispositivos muito pequenos */
+@media (max-width: 480px) {
+  .footer {
+    padding: 25px 10px 15px;
+  }
+  
+  .businessName {
+    font-size: 18px;
+  }
+  
+  .address {
+    font-size: 13px;
+  }
+  
+  .sectionTitle {
+    font-size: 15px;
+  }
+  
+  .socialLink {
+    font-size: 13px;
+  }
+  
+  .socialIcon {
+    font-size: 16px;
+  }
+  
+  .copyright {
+    font-size: 11px;
+  }
+  
+  .developedBy {
+    font-size: 10px;
+  }
+  
+  .logo {
+    height: 20px;
+  }
+}
