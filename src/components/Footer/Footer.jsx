@@ -10,9 +10,9 @@ const Footer = () => {
       <div className={styles.footerContent}>
         {/* Seção Principal */}
         <div className={styles.mainSection}>
-          <h3 className={styles.businessName}>Andrade Barber</h3>
+          <h3 className={styles.businessName}>Navalha e Estilo</h3>
           <p className={styles.address}>
-            Av. Estrada Itaquera, Guaianases 2766
+            Av. José Pinheiro Borges, S/N - Itaquera, São Paulo - SP, 08220-900<br />
           </p>
         </div>
 
@@ -21,7 +21,7 @@ const Footer = () => {
           <h4 className={styles.sectionTitle}>Redes Sociais</h4>
           <div className={styles.socialLinks}>
             <a 
-              href="https://www.instagram.com/andradebarber__" 
+              href="https://www.instagram.com/anhangueraedu" 
               target="_blank" 
               rel="noopener noreferrer"
               className={styles.socialLink}
@@ -30,7 +30,7 @@ const Footer = () => {
               Instagram
             </a>
             <a 
-              href="https://wa.me/5511988862987" 
+              href="https://wa.me/5511962619817" 
               target="_blank" 
               rel="noopener noreferrer"
               className={styles.socialLink}
@@ -44,7 +44,7 @@ const Footer = () => {
         {/* Seção Copyright e Desenvolvedor */}
         <div className={styles.bottomSection}>
           <p className={styles.copyright}>
-            &copy; {new Date().getFullYear()} Andrade Barber. Todos os direitos reservados.
+            &copy; {new Date().getFullYear()} Navalha e Estilo. Todos os direitos reservados.
           </p>
           <div className={styles.developer}>
             <span className={styles.developedBy}>Desenvolvido por</span>
